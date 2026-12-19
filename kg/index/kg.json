@@ -1,0 +1,747 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/knowledge-graph",
+   "type": "Concept",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graph"
+   },
+   "page": "index",
+   "anchor": "#start",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "점(개체)과 선(관계)으로 지식을 이어 놓은 그림."
+   }
+  },
+  {
+   "id": "lab:work/second-brain-os",
+   "type": "Work",
+   "label": {
+    "ko": "Second Brain OS",
+    "en": "Second Brain OS"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "AI 에이전트 개발자를 위한 무료 공개 학습 자료와 그 3D 지식 그래프 사이트(MIT 라이선스)."
+   }
+  },
+  {
+   "id": "lab:concept/second-brain",
+   "type": "Concept",
+   "label": {
+    "ko": "세컨드 브레인",
+    "en": "Second brain"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "에이전트가 읽고 쓰는 평문 폴더 하나에, 읽고 이해한 것을 모아 두고 질문할 수 있게 한 개인 지식 저장소."
+   }
+  },
+  {
+   "id": "lab:concept/set-partition",
+   "type": "Concept",
+   "label": {
+    "ko": "집합의 분할",
+    "en": "Set partition"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "전체를 겹치지 않는 조각으로 나누는 것. 조각의 개수를 모두 더하면 전체와 같다."
+   }
+  },
+  {
+   "id": "lab:method/dual-classification",
+   "type": "Method",
+   "label": {
+    "ko": "영역·수준 이중 분류",
+    "en": "Area and level classification"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "같은 자료를 주제 영역과 난이도라는 두 기준으로 동시에 나눠 찾아가는 길을 둘로 만드는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/node-type",
+   "type": "Concept",
+   "label": {
+    "ko": "노드 종류",
+    "en": "Node type"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "점마다 붙이는 등급(맨 위·묶음·섹션·페이지·용어·도구·자료 등). 점이 무엇인지를 맡는다."
+   }
+  },
+  {
+   "id": "lab:method/size-by-type",
+   "type": "Method",
+   "label": {
+    "ko": "종류별 크기 공식",
+    "en": "Type-specific node sizing"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "점의 크기를 종류마다 다른 공식으로 정하는 방법. 페이지는 1.4 + 0.11 × 연결 수."
+   }
+  },
+  {
+   "id": "lab:concept/linear-function",
+   "type": "Concept",
+   "label": {
+    "ko": "일차함수",
+    "en": "Linear function"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "y = ax + b 꼴의 함수. x가 하나 늘 때 y가 a만큼 일정하게 늘어난다."
+   }
+  },
+  {
+   "id": "lab:concept/edge-type",
+   "type": "Concept",
+   "label": {
+    "ko": "엣지 종류",
+    "en": "Edge type"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "선마다 붙이는 관계 이름(소속·용어 언급·본문 링크·읽는 순서·사용·관련·인용·핸드북 연결)."
+   }
+  },
+  {
+   "id": "lab:concept/hidden-edge",
+   "type": "Concept",
+   "label": {
+    "ko": "숨김 선",
+    "en": "Hidden edge"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "배치 계산에만 쓰고 화면에는 그리지 않는 선. Second Brain OS에는 128개가 있다."
+   }
+  },
+  {
+   "id": "lab:method/focus-mode",
+   "type": "Method",
+   "label": {
+    "ko": "초점 보기",
+    "en": "Focus mode"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "점 하나를 고르면 바로 이어진 이웃만 밝히고 나머지는 흐리게 남기는 화면."
+   }
+  },
+  {
+   "id": "lab:method/depth-fog",
+   "type": "Method",
+   "label": {
+    "ko": "거리 안개",
+    "en": "Depth fog"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "카메라에서 먼 점일수록 옅게 그리는 방법. 진하기 = 1 − (거리 − near) ÷ (far − near), 0.12~1."
+   }
+  },
+  {
+   "id": "lab:concept/hash-routing",
+   "type": "Concept",
+   "label": {
+    "ko": "화면 주소",
+    "en": "Hash routing"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "#/n/점이름처럼 화면마다 주소를 붙여 그 화면을 링크로 보낼 수 있게 하는 것."
+   }
+  },
+  {
+   "id": "lab:method/static-generation",
+   "type": "Method",
+   "label": {
+    "ko": "문서에서 지도 생성",
+    "en": "Static graph generation"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "빌드 스크립트가 마크다운 문서를 읽어 점과 선 데이터를 만들어 내는 방법. 지도와 문서가 어긋나지 않는다."
+   }
+  },
+  {
+   "id": "lab:concept/content-hash",
+   "type": "Concept",
+   "label": {
+    "ko": "내용 지문",
+    "en": "Content hash"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "파일 내용으로 만든 짧은 값. 내용이 바뀌면 값도 바뀌어 브라우저가 옛 파일을 쓰지 않게 한다."
+   }
+  },
+  {
+   "id": "lab:concept/force-layout",
+   "type": "Concept",
+   "label": {
+    "ko": "힘 배치",
+    "en": "Force-directed layout"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "점끼리 밀어내고 선으로 당기는 힘을 계산해 자리를 정하는 배치. 3D 높이에도 뜻이 없다."
+   }
+  },
+  {
+   "id": "lab:method/fixed-height",
+   "type": "Method",
+   "label": {
+    "ko": "높이 고정 배치",
+    "en": "Fixed-height layered layout"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "점의 높이를 묶음(층)에 고정하고 나머지 자리만 정하는 3D 배치."
+   }
+  },
+  {
+   "id": "lab:metric/height-accuracy",
+   "type": "Metric",
+   "label": {
+    "ko": "높이로 묶음 맞히기",
+    "en": "Group accuracy from height"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "높이만 보고 가장 가까운 묶음 평균에 배정했을 때 맞힌 비율."
+   }
+  },
+  {
+   "id": "lab:metric/edge-length",
+   "type": "Metric",
+   "label": {
+    "ko": "선 평균 길이",
+    "en": "Mean edge length"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "선 길이의 평균을 지도 크기로 나눈 값. 짧을수록 덜 엉킨다."
+   }
+  },
+  {
+   "id": "lab:claim/two-partitions",
+   "type": "Claim",
+   "label": {
+    "ko": "130쪽은 영역과 수준 두 기준으로 모두 나뉜다",
+    "en": "130 pages are split by both area and level"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "영역 21·44·65, 수준 30·47·53. 둘 다 합이 130."
+   },
+   "source": [
+    {
+     "ref": "sbos2026",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/assistant-error",
+   "type": "Claim",
+   "label": {
+    "ko": "AI 비서의 판단도 원본으로 확인해야 한다",
+    "en": "AI assistant claims need source checks"
+   },
+   "page": "index",
+   "anchor": "#judge",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "AI 비서가 '수준별 분류는 없다'고 고쳐 말했지만 README에는 수준별 목록이 있었다."
+   },
+   "source": [
+    {
+     "ref": "sbos2026",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/fixed-vs-force",
+   "type": "Claim",
+   "label": {
+    "ko": "높이 고정은 묶음 구분, 힘 배치는 짧은 선에 유리",
+    "en": "Fixed height aids grouping; force layout shortens edges"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "작은 예시 지도(점 36개) 대결 결과. 조건마다 승자가 다르다."
+   },
+   "source": [
+    {
+     "ref": "sbos2026",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:limitation/no-height-meaning",
+   "type": "Limitation",
+   "label": {
+    "ko": "3D 높이에 뜻이 없음",
+    "en": "Height carries no meaning"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "Second Brain OS 지도의 높이는 힘 계산 결과일 뿐 묶음이나 분야를 나타내지 않는다."
+   }
+  },
+  {
+   "id": "lab:limitation/manual-map-drift",
+   "type": "Limitation",
+   "label": {
+    "ko": "손으로 그린 지도는 낡는다",
+    "en": "Hand-drawn maps drift"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "글이 늘 때마다 고치지 않으면 지도와 문서가 어긋난다."
+   }
+  },
+  {
+   "id": "lab:question/height-for-ahnboat",
+   "type": "Question",
+   "label": {
+    "ko": "ahnboat 지도의 높이를 층에 고정하면 무엇이 보일까?",
+    "en": "What appears if ahnboat floors fix the height?"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 3,
+   "status": "open",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "다음 글(post.html)에서 실제 데이터로 시도한다."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:work/second-brain-os",
+   "p": "lab:partOf",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#top",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/set-partition",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/dual-classification",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/two-partitions",
+   "p": "lab:assertedIn",
+   "o": "lab:work/second-brain-os",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/dual-classification",
+   "p": "lab:partOf",
+   "o": "lab:work/second-brain-os",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/second-brain",
+   "p": "lab:partOf",
+   "o": "lab:work/second-brain-os",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/assistant-error",
+   "p": "lab:supports",
+   "o": "lab:claim/two-partitions",
+   "anchor": "#judge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/node-type",
+   "p": "lab:partOf",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/linear-function",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/size-by-type",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/size-by-type",
+   "p": "lab:dependsOn",
+   "o": "lab:concept/node-type",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/edge-type",
+   "p": "lab:partOf",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/hidden-edge",
+   "p": "lab:partOf",
+   "o": "lab:concept/edge-type",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/focus-mode",
+   "p": "lab:dependsOn",
+   "o": "lab:concept/edge-type",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/depth-fog",
+   "p": "lab:partOf",
+   "o": "lab:method/focus-mode",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/linear-function",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/depth-fog",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/hash-routing",
+   "p": "lab:partOf",
+   "o": "lab:method/focus-mode",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/manual-map-drift",
+   "p": "lab:addressedBy",
+   "o": "lab:method/static-generation",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/content-hash",
+   "p": "lab:partOf",
+   "o": "lab:method/static-generation",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/force-layout",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/no-height-meaning",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/no-height-meaning",
+   "p": "lab:addressedBy",
+   "o": "lab:method/fixed-height",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/fixed-height",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/height-accuracy",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/force-layout",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/edge-length",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/fixed-height",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/force-layout",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/fixed-vs-force",
+   "p": "lab:supports",
+   "o": "lab:method/fixed-height",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/fixed-height",
+   "p": "lab:motivates",
+   "o": "lab:question/height-for-ahnboat",
+   "anchor": "#sum",
+   "confidence": "high"
+  }
+ ],
+ "topicLabels": {
+  "lab:topic/knowledge-graph": "지식 그래프"
+ }
+}

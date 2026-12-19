@@ -1,0 +1,646 @@
+{
+ "version": "1.0",
+ "page": "post",
+ "nodes": [
+  {
+   "id": "lab:concept/layered-ontology",
+   "type": "Concept",
+   "label": {
+    "ko": "층별 온톨로지",
+    "en": "Layered ontology"
+   },
+   "page": "post",
+   "anchor": "#start",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "개념을 분야(층) 위에 놓고, 층 사이를 공유 개념(통로)으로 잇는 온톨로지 구조."
+   }
+  },
+  {
+   "id": "lab:concept/nrf-classification",
+   "type": "Concept",
+   "label": {
+    "ko": "학술표준분류 중분류",
+    "en": "NRF research classification (middle level)"
+   },
+   "page": "post",
+   "anchor": "#start",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "교육부·한국연구재단 학술표준분류의 대분류 아래 단계. 이 지도의 층 9개(철학·경제학·경영학·회계학·수학·통계학·컴퓨터학·미술·뇌과학)."
+   }
+  },
+  {
+   "id": "lab:concept/passage",
+   "type": "Concept",
+   "label": {
+    "ko": "통로",
+    "en": "Passage between floors"
+   },
+   "page": "post",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "같은 개념이 여러 층에 들어 있을 때 위아래로 이웃한 층의 그 개념을 잇는 선. 층 k개에 든 개념은 통로 k − 1개."
+   }
+  },
+  {
+   "id": "lab:concept/candidate-passage",
+   "type": "Concept",
+   "label": {
+    "ko": "후보 통로",
+    "en": "Candidate passage"
+   },
+   "page": "post",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "층이 다른 같은 이름 노드나 정의가 비슷한 노드 쌍. 자동으로 찾은 것이라 확인이 필요하다."
+   }
+  },
+  {
+   "id": "lab:concept/in-floor-relation",
+   "type": "Concept",
+   "label": {
+    "ko": "층 안 관계",
+    "en": "In-floor relation"
+   },
+   "page": "post",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "해설의 지식 색인에 적힌 개념 사이 관계. 두 끝이 함께 든 층마다 그 층 안에 그린다."
+   }
+  },
+  {
+   "id": "lab:concept/summation",
+   "type": "Concept",
+   "label": {
+    "ko": "수열의 합(Σ)",
+    "en": "Summation"
+   },
+   "page": "post",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "여러 항을 모두 더하는 것. 통로 수 = Σ (k − 1) × 그런 개념 수."
+   }
+  },
+  {
+   "id": "lab:method/fixed-floor-height",
+   "type": "Method",
+   "label": {
+    "ko": "층 높이 고정",
+    "en": "Fixed floor height"
+   },
+   "page": "post",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "층 번호 × 간격 120으로 높이를 정하고 층 안 자리는 원본 덩어리 배치를 그대로 쓰는 3D 배치."
+   }
+  },
+  {
+   "id": "lab:concept/perspective-projection",
+   "type": "Concept",
+   "label": {
+    "ko": "원근 투영",
+    "en": "Perspective projection"
+   },
+   "page": "post",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "화면 위치 = f × X ÷ (D + Z). 멀수록 작게 그린다(닮은 삼각형의 비)."
+   }
+  },
+  {
+   "id": "lab:method/focus-view",
+   "type": "Method",
+   "label": {
+    "ko": "초점 보기",
+    "en": "Focus view"
+   },
+   "page": "post",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "개념 하나를 고르면 그 개념이 든 모든 층의 자리와 바로 이어진 이웃만 밝히는 화면."
+   }
+  },
+  {
+   "id": "lab:concept/neighborhood",
+   "type": "Concept",
+   "label": {
+    "ko": "이웃 집합",
+    "en": "Neighborhood"
+   },
+   "page": "post",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "고른 개념과 선 하나로 바로 이어진 개념들의 모임."
+   }
+  },
+  {
+   "id": "lab:method/build-layers3d",
+   "type": "Method",
+   "label": {
+    "ko": "3D 데이터 자동 생성",
+    "en": "build_layers3d.py"
+   },
+   "page": "post",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "온톨로지 피드의 layers.json 하나를 읽어 3D 보기용 파일 하나를 만드는 스크립트. 사람이 고치는 데이터가 없다."
+   }
+  },
+  {
+   "id": "lab:concept/compression-ratio",
+   "type": "Concept",
+   "label": {
+    "ko": "압축률",
+    "en": "Compression ratio"
+   },
+   "page": "post",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "압축 뒤 크기 ÷ 원래 크기 × 100."
+   }
+  },
+  {
+   "id": "lab:metric/shared-count",
+   "type": "Metric",
+   "label": {
+    "ko": "공유 개념 수",
+    "en": "Shared concept count"
+   },
+   "page": "post",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "두 층에 함께 든 개념의 수."
+   }
+  },
+  {
+   "id": "lab:metric/jaccard",
+   "type": "Metric",
+   "label": {
+    "ko": "자카드 계수",
+    "en": "Jaccard index"
+   },
+   "page": "post",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "A∩B ÷ (A + B − A∩B). 두 층이 서로 겹치는 비율."
+   }
+  },
+  {
+   "id": "lab:concept/perspective",
+   "type": "Concept",
+   "label": {
+    "ko": "관점",
+    "en": "Perspective"
+   },
+   "page": "post",
+   "anchor": "#sum",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "개념을 어떤 시각(수식·계산, 절차·방법, 데이터·측정 등 8가지)으로 설명했는지를 나타내는 꼬리표."
+   }
+  },
+  {
+   "id": "lab:claim/overfitting-six",
+   "type": "Claim",
+   "label": {
+    "ko": "과적합은 여섯 층에 걸친 유일한 개념",
+    "en": "Overfitting is the only concept spanning six floors"
+   },
+   "page": "post",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "경영학·수학·통계학·컴퓨터학·미술·뇌과학 (데이터 기준일 2026-12-20)."
+   },
+   "source": [
+    {
+     "ref": "ahnboatfeed2026",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/jaccard-top",
+   "type": "Claim",
+   "label": {
+    "ko": "비율로 재면 경영학–통계학이 가장 많이 겹친다",
+    "en": "By Jaccard, business–statistics overlap most"
+   },
+   "page": "post",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "공유 개념 수 1등은 컴퓨터학–통계학(412), 자카드 1등은 경영학–통계학(0.113)."
+   },
+   "source": [
+    {
+     "ref": "ahnboatfeed2026",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/same-name-diff-meaning",
+   "type": "Claim",
+   "label": {
+    "ko": "같은 이름이 분야마다 다른 뜻일 수 있다",
+    "en": "Same label can mean different things across fields"
+   },
+   "page": "post",
+   "anchor": "#judge",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "희소성(경제학의 자원 희소성 vs 컴퓨터학의 데이터 희소), 채널(신경망의 판 수 vs 전극 신호 줄)."
+   },
+   "source": [
+    {
+     "ref": "ahnboatfeed2026",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:limitation/perspective-as-filter",
+   "type": "Limitation",
+   "label": {
+    "ko": "관점은 아직 거르기 꼬리표",
+    "en": "Perspective is only a filter tag"
+   },
+   "page": "post",
+   "anchor": "#sum",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "'개념 × 관점' 보기를 별도 점으로 세우는 일은 남았다."
+   }
+  },
+  {
+   "id": "lab:limitation/candidate-unverified",
+   "type": "Limitation",
+   "label": {
+    "ko": "후보 통로는 확인 전",
+    "en": "Candidates are unverified"
+   },
+   "page": "post",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "같은 이름이라도 뜻이 다른 짝이 섞여 있어, 확인한 짝만 통로로 올려야 한다."
+   }
+  },
+  {
+   "id": "lab:question/floor-order",
+   "type": "Question",
+   "label": {
+    "ko": "층 순서를 자카드 값으로 정하면 통로가 짧아질까?",
+    "en": "Would Jaccard-based floor order shorten passages?"
+   },
+   "page": "post",
+   "anchor": "#sum",
+   "level": 3,
+   "status": "open",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "지금은 분류 코드 순서. 가까운 분야끼리 이웃하게 바꿔 비교할 일."
+   }
+  },
+  {
+   "id": "lab:work/second-brain-os",
+   "type": "Work",
+   "label": {
+    "ko": "Second Brain OS",
+    "en": "Second Brain OS"
+   },
+   "page": "post",
+   "anchor": "#top",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "앞 글에서 뜯어본 공개 저장소. 점 종류·선 종류·초점 보기·자동 생성의 출처."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/nrf-classification",
+   "p": "lab:partOf",
+   "o": "lab:concept/layered-ontology",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/passage",
+   "p": "lab:partOf",
+   "o": "lab:concept/layered-ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/candidate-passage",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/passage",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/in-floor-relation",
+   "p": "lab:partOf",
+   "o": "lab:concept/layered-ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/summation",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/passage",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/candidate-passage",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/candidate-unverified",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/same-name-diff-meaning",
+   "p": "lab:supports",
+   "o": "lab:limitation/candidate-unverified",
+   "anchor": "#judge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/fixed-floor-height",
+   "p": "lab:dependsOn",
+   "o": "lab:concept/nrf-classification",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/perspective-projection",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/fixed-floor-height",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/focus-view",
+   "p": "lab:dependsOn",
+   "o": "lab:concept/neighborhood",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/overfitting-six",
+   "p": "lab:supports",
+   "o": "lab:concept/passage",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/build-layers3d",
+   "p": "lab:partOf",
+   "o": "lab:concept/layered-ontology",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/compression-ratio",
+   "p": "lab:partOf",
+   "o": "lab:method/build-layers3d",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/shared-count",
+   "p": "lab:contrastsWith",
+   "o": "lab:metric/jaccard",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/jaccard-top",
+   "p": "lab:supports",
+   "o": "lab:metric/jaccard",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/jaccard",
+   "p": "lab:motivates",
+   "o": "lab:question/floor-order",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/perspective",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/perspective-as-filter",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/focus-view",
+   "p": "lab:derivedFrom",
+   "o": "lab:work/second-brain-os",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/build-layers3d",
+   "p": "lab:derivedFrom",
+   "o": "lab:work/second-brain-os",
+   "anchor": "#lv4",
+   "confidence": "high"
+  }
+ ],
+ "topicLabels": {
+  "lab:topic/knowledge-graph": "지식 그래프"
+ }
+}

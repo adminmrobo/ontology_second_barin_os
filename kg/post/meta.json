@@ -1,0 +1,42 @@
+{
+ "title": "층을 높이에 고정하면",
+ "number": "온톨로지 편 · 제작기",
+ "series": "자연어 분석과 LLM 연구실",
+ "about": [
+  "lab:concept/layered-ontology",
+  "lab:concept/passage",
+  "lab:method/fixed-floor-height",
+  "lab:method/focus-view"
+ ],
+ "basedOn": [
+  "ahnboatfeed2026",
+  "sbos2026"
+ ],
+ "educationalLevel": "입문",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-12-20",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "license": "CC BY-NC 4.0",
+ "url": "https://adminmrobo.github.io/ontology_second_barin_os/post.html",
+ "registry": "KG_00_registry 0.2",
+ "learningResourceType": "explainer",
+ "seeAlso": "https://adminmrobo.github.io/ontology_second_barin_os/",
+ "domain": [
+  "ai"
+ ],
+ "suggestedCitation": "안상선 (2026). 층을 높이에 고정하면. 자연어 분석과 LLM 연구실 · 온톨로지 편, v1.0."
+}

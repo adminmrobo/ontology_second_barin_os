@@ -1,0 +1,190 @@
+[
+ {
+  "id": "ahnboatfeed2026",
+  "type": "dataset",
+  "title": "ahnboat lab 온톨로지 피드 — 층별 온톨로지 데이터(feeds/layers.json)",
+  "author": [
+   {
+    "literal": "안상선"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "GitHub adminmrobo/ahnboat_ontology_feed",
+  "URL": "https://adminmrobo.github.io/ahnboat_ontology_feed/layers/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/ahnboatfeed2026",
+   "role": "primary",
+   "supports": [
+    "lab:claim/overfitting-six",
+    "lab:claim/jaccard-top"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "저장소 파일 직접 확인, 2026-12-20",
+   "checkedSource": "repo"
+  }
+ },
+ {
+  "id": "nrf2024",
+  "type": "report",
+  "title": "학술표준분류 해설서",
+  "author": [
+   {
+    "literal": "한국연구재단"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "한국연구재단 (2024-11)",
+  "URL": "",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/nrf2024",
+   "role": "primary",
+   "supports": [
+    "lab:concept/nrf-classification"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "저장소 파일 직접 확인, 2026-12-20",
+   "checkedSource": "repo"
+  }
+ },
+ {
+  "id": "sbos2026",
+  "type": "software",
+  "title": "Second Brain OS: Guides and resources for AI engineers",
+  "author": [
+   {
+    "literal": "undefinedKi"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "GitHub undefined-ui/second-brain-os (MIT License)",
+  "URL": "https://github.com/undefined-ui/second-brain-os",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/sbos2026",
+   "role": "primary",
+   "supports": [
+    "lab:work/second-brain-os"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "저장소 파일 직접 확인, 2026-12-20",
+   "checkedSource": "repo"
+  }
+ },
+ {
+  "id": "jaccard1901",
+  "type": "article-journal",
+  "title": "Étude comparative de la distribution florale dans une portion des Alpes et du Jura",
+  "author": [
+   {
+    "family": "Jaccard",
+    "given": "Paul"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1901
+    ]
+   ]
+  },
+  "container-title": "Bulletin de la Société Vaudoise des Sciences Naturelles",
+  "volume": "37",
+  "page": "547-579",
+  "URL": "",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/jaccard1901",
+   "role": "background",
+   "supports": [
+    "lab:metric/jaccard"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": true,
+    "doi": false
+   },
+   "checkedBy": "서지 사항 표준 인용과 대조",
+   "checkedSource": "reference"
+  }
+ }
+]
