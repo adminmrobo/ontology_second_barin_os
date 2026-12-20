@@ -1,6 +1,6 @@
 # 이미지 명세서 — 두 번째 뇌의 지도를 뜯어보면 · 층을 높이에 고정하면
 
-지금은 대체 표지(픽셀 캔버스 + 캐릭터 팩 그림)를 씁니다. GPT 이미지 API 작업 꾸러미(`ontology_second_barin_os_GPT작업_16장.zip`)로 받은 그림을 `assets/img/`에 WebP로 넣습니다.
+2026-12-20 GPT 이미지 API 작업 꾸러미(`ontology_second_barin_os_GPT작업_16장.zip`)로 16장을 모두 받아 `assets/img/`에 WebP로 넣었습니다(표지 1600×900 · 220 KB 이하, 장면 1200×675 · 180 KB 이하). 페이지의 그림 설명은 실제 그림에 맞춰 고쳤습니다. 공유 미리보기는 표지에서 만든 `assets/og-index.jpg`, `assets/og-post.jpg`.
 
 - 화풍: 16비트 RPG 픽셀아트(고해상도로 직접 그린 촘촘한 픽셀), 흰 연구실 배경
 - 규격: 표지 1600×900 WebP(220 KB 이하), 장면 1200×800 WebP(180 KB 이하)
