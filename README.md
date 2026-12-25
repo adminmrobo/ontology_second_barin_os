@@ -193,28 +193,28 @@ python3 tools/build_layers3d.py --src layers.json  # 내려받아 둔 사본으�
 
 <a id="ja"></a>
 
-# If you take apart the map of the second brain · If you fix height to the layer — Natural-language analysis and LLM lab · Ontology edition
+# 二つ目の脳の地図を分解してみると · 層を高さに固定すると — 自然言語分析とLLM研究室 · オントロジー編
 
-This is the record of dissecting the 3D knowledge graph of the public repository [Second Brain OS](https://github.com/undefined-ui/second-brain-os) (Post 1), and transplanting the design I learned there to the ahnboat.xyz lab ontology to make a 3D map with fixed layer heights (Post 2).
+公開リポジトリ [Second Brain OS](https://github.com/undefined-ui/second-brain-os) の3Dナレッジグラフを分解し(記事1)、そこから学んだ設計をahnboat.xyz研究室のオントロジーに移して、層の高さを固定した3D地図を作った記録(記事2)です。
 
 | ファイル | 内容 | View |
 |---|---|---|
-| `index.html` | Post 1 · If you take apart the map of the second brain — Introduction to Second Brain OS | [View](https://adminmrobo.github.io/ontology_second_barin_os/index.ja.html) |
-| `post.html` | Post 2 · If you fix height to the layer — Making the ahnboat ontology in 3D | [View](https://adminmrobo.github.io/ontology_second_barin_os/post.ja.html) |
-| `layers3d.html` | Result · Layered ontology 3D viewer (8,347 concepts · 9 layers) | [View](https://adminmrobo.github.io/ontology_second_barin_os/layers3d.ja.html) |
+| `index.html` | 記事1 · 二つ目の脳の地図を分解してみると — Second Brain OS紹介 | [View](https://adminmrobo.github.io/ontology_second_barin_os/index.ja.html) |
+| `post.html` | 記事2 · 層を高さに固定すると — ahnboatオントロジー3D制作記 | [View](https://adminmrobo.github.io/ontology_second_barin_os/post.ja.html) |
+| `layers3d.html` | 成果物 · 層別オントロジーの3D表示 (概念8,347個 · 9層) | [View](https://adminmrobo.github.io/ontology_second_barin_os/layers3d.ja.html) |
 
-- `tools/build_layers3d.py` — reads `feeds/layers.json` from the ontology feed and builds `assets/layers3d-data.js`
-- `assets/` — 3D viewer data (generated files) and shared preview images
-- `kg/` — per-post knowledge index sources (kg, refs, meta.json)
+- `tools/build_layers3d.py` — オントロジーフィードの `feeds/layers.json` を読み、`assets/layers3d-data.js` を作る
+- `assets/` — 3D表示データ(生成ファイル)、共有用プレビュー画像
+- `kg/` — 記事ごとの知識索引の元データ(kg・refs・meta.json)
 
 ## Languages
 
-This series is available in the Korean original and six translations.
+このシリーズは韓国語の原本と外国語版6つで読めます。
 
-- How to choose: Pick from the 🌐 language selector in the top menu or the 🌐 banner at the bottom right. The chosen language is remembered by the browser.
-- Auto-switch: On your first visit to a Korean page, if your browser language is supported, it switches to that language version. Opening a translated address keeps that version.
-- Append `?lang=en` (or similar) to the address to open it directly in that language.
-- Translated files are named `name.langcode.html`.
+- 選び方: 画面最上部のメニューの🌐言語選択ボックスか、右下の🌐バナーで選びます。選んだ言語はブラウザに記憶されます。
+- 自動切替: 韓国語ページに初めて入ると、ブラウザの言語が対応言語の場合その言語版に移ります。翻訳版のアドレスから入った場合はそのまま開きます。
+- アドレスの末尾に `?lang=en` のように付けると、その言語ですぐ開きます。
+- 言語版ファイルは `名前.言語コード.html` の形式です。
 
 <!-- i18n:langtable -->
 | Languages | File name | View |
@@ -228,29 +228,29 @@ This series is available in the Korean original and six translations.
 | Tiếng Việt | `index.vi.html` | [View](https://adminmrobo.github.io/ontology_second_barin_os/index.vi.html) |
 <!-- /i18n:langtable -->
 
-## Rebuilding the 3D viewer
+## 3D表示を作り直す
 
 ```bash
 python3 tools/build_layers3d.py                    # 공개 주소에서 최신 layers.json을 받아 만든다
 python3 tools/build_layers3d.py --src layers.json  # 내려받아 둔 사본으로 만든다
 ```
 
-Data flow: commentary page knowledge index (#kg) → `ahnboat_lab_cover_status` ontology → `build_layers.py` in `ahnboat_ontology_feed` (layers, viewpoints, channels) → `feeds/layers.json` → `build_layers3d.py` in this repository → `layers3d.html`.
-The rules that set layers, viewpoints, and channels live in one place, the original (ontology feed). This repository only converts the results for 3D.
+データの流れ: 解説ページの知識索引(#kg) → `ahnboat_lab_cover_status` のオントロジー → `ahnboat_ontology_feed` の `build_layers.py`(層・観点・通路) → `feeds/layers.json` → このリポジトリの `build_layers3d.py` → `layers3d.html`。
+層・観点・通路を決める規則は元(オントロジーフィード)の一箇所だけに置き、このリポジトリは結果を3Dに合わせて変えるだけです。
 
-## How to use the 3D viewer
+## 3D表示の使い方
 
-- Drag to rotate, wheel or two-finger pinch to zoom, click a point to keep only that concept and its neighbors.
-- In the legend, toggle layers on and off (double-click to isolate one layer), toggle line types (intra-layer relations · channels · candidate channels), and filter by viewpoint.
-- Add `#/c/conceptname` to the URL to open the view with that concept selected. Example: `layers3d.html#/c/overfitting`
-- Adding `?embed=1` opens it in a shape convenient for embedding in other pages.
+- ドラッグで回す、ホイール・二本指で拡大、点を押すとその概念と隣だけが残ります。
+- 凡例で層を消す・点ける(ダブルクリックでその層だけ)、線の種類(層内の関係 · 通路 · 候補通路)の表示切替、観点で絞り込み。
+- アドレスの末尾 `#/c/概念名` で、その概念を選んだ画面をすぐ開きます。例: `layers3d.html#/c/過学習`
+- `?embed=1` を付けると、他のページに埋め込みやすい形で開きます。
 
-## References and license
+## 参考とライセンス
 
 - 文：Ahn Sangsun（株式会社M-Robo 代表、[www.ahnboat.xyz](https://www.ahnboat.xyz)）· コンテンツ CC BY-NC 4.0
-- Second Brain OS (MIT License) was analyzed for its structure and design; its code was not carried over. The 3D viewer was written from scratch without external libraries.
-- Numbers are based on the layered ontology data, 2026-12-20 edition, and will change as commentary grows.
-- Lab characters in the illustrations: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
+- Second Brain OS(MIT License)は構造と設計を分析して参考にしましたが、そのコードは持ち込んでいません。3D表示は外部ライブラリなしで新たに書きました。
+- 数字は層別オントロジーデータ 2026-12-20版に基づき、解説が増えると変わります。
+- 図の研究室キャラクター: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
 
 ---
 
