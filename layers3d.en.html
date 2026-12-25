@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "layers3d.html", "en": "layers3d.en.html", "zh": "layers3d.zh.html", "ja": "layers3d.ja.html", "uz": "layers3d.uz.html", "ru": "layers3d.ru.html", "vi": "layers3d.vi.html"}, "cur": "en", "auto": true, "key": "ontology_second_barin_os_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layered ontology 3D view — ahnboat lab</title>
+<meta name="description" content="Places the 8,347 concepts of the ahnboat.xyz lab in 9 layers of academic-classification mid-level, fixes each layer's height, and views them in 3D. Intra-layer links, passages, and candidate passages can be toggled separately, and clicking a concept leaves only its neighbors.">
+<meta property="og:title" content="Layered ontology 3D view — ahnboat lab">
+<meta property="og:image" content="https://adminmrobo.github.io/ontology_second_barin_os/assets/og-layers3d.png">
+<meta name="ahnboat:skill" content="ai-lab-explainer-plain 1.6">
+<style>
+:root{--ink:#1d2433;--sub:#5b6476;--rule:#dfe3ea;--panel:#ffffff;--soft:#f5f7fa;--accent:#2f5bd3;--font:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#fff;color:var(--ink);font:14px/1.5 var(--font);overflow:hidden}
+#cv{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#cv.drag{cursor:grabbing}
+header{position:fixed;top:0;left:0;right:0;display:flex;gap:10px;align-items:center;padding:10px 14px;pointer-events:none;flex-wrap:wrap}
+header>*{pointer-events:auto}
+.brand{font-weight:800;font-size:15px;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:6px 10px}
+.brand small{display:block;font-weight:500;color:var(--sub);font-size:11.5px}
+.search{position:relative}
+.search input{width:220px;max-width:52vw;font:inherit;padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:#fff}
+.sug{position:absolute;top:100%;left:0;right:0;margin-top:4px;background:#fff;border:1px solid var(--rule);border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.08);max-height:300px;overflow:auto;display:none;z-index:5}
+.sug button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 10px;font:inherit;cursor:pointer}
+.sug button:hover,.sug button:focus{background:var(--soft)}
+.sug small{color:var(--sub)}
+.bt{font:inherit;font-size:13px;border:1px solid var(--rule);background:#fff;border-radius:999px;padding:6px 11px;cursor:pointer;color:var(--ink)}
+.bt[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#legend{position:fixed;left:12px;bottom:12px;background:rgba(255,255,255,.94);border:1px solid var(--rule);border-radius:12px;padding:10px 12px;max-width:min(560px,calc(100vw - 24px));font-size:12.5px}
+#legend h4{margin:0 0 4px;font-size:11.5px;color:var(--sub);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+.row:last-child{margin-bottom:0}
+.chip{font:inherit;font-size:12px;border:1px solid var(--rule);background:#fff;border-radius:999px;padding:3px 9px 3px 7px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;color:var(--ink)}
+.chip i{width:9px;height:9px;display:inline-block;border-radius:2px}
+.chip[aria-pressed="false"]{opacity:.38;text-decoration:line-through}
+.chip.solo{outline:2px solid var(--ink)}
+select{font:inherit;font-size:12.5px;padding:4px 6px;border:1px solid var(--rule);border-radius:8px;background:#fff}
+#panel{position:fixed;top:64px;right:12px;width:340px;max-height:calc(100% - 80px);overflow:auto;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:14px 16px;box-shadow:0 8px 26px rgba(0,0,0,.08);display:none}
+#panel h2{margin:0 0 4px;font-size:18px}
+#panel .kind{color:var(--sub);font-size:12px}
+#panel p{margin:8px 0}
+#panel .tags{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+#panel .tag{font-size:11.5px;border-radius:6px;padding:2px 7px;color:#fff}
+#panel .tag.p{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+#panel h3{font-size:12.5px;color:var(--sub);margin:12px 0 4px}
+#panel ul{list-style:none;margin:0;padding:0}
+#panel li{padding:3px 0;border-bottom:1px dashed var(--rule);font-size:13px}
+#panel li button{border:0;background:none;font:inherit;color:var(--accent);cursor:pointer;padding:0;text-align:left}
+#panel li small{color:var(--sub)}
+#panel .x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--sub)}
+#panel a.go{display:inline-block;margin-top:4px;color:var(--accent)}
+#stat{position:fixed;right:12px;bottom:12px;background:rgba(255,255,255,.94);border:1px solid var(--rule);border-radius:10px;padding:6px 10px;font-size:11.5px;color:var(--sub);text-align:right}
+#hint{position:fixed;left:50%;top:64px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font-size:12.5px;opacity:.9;transition:opacity .6s;pointer-events:none}
+#loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:15px}
+.embed .brand small,.embed #stat{display:none}
+#legend.fold .row.more{display:none}
+#legend.fold h4{cursor:pointer}
+#legend.fold h4::after{content:' · click to expand line types and perspectives';font-weight:400}
+@media (min-width:761px){.embed #panel{width:300px;top:58px;max-height:calc(100% - 70px)}}
+@media (max-width:760px){
+ #panel{top:auto;bottom:0;right:0;left:0;width:auto;max-height:46%;border-radius:14px 14px 0 0}
+ #legend{bottom:10px;left:10px;right:10px;padding:8px 10px;max-height:34%;overflow:auto}
+ #legend .chip{font-size:11.5px;padding:2px 7px 2px 6px}
+ #hint{top:112px;font-size:11.5px;white-space:nowrap}
+ .brand{padding:4px 8px;font-size:14px}
+ #stat{display:none}
+ .search input{width:150px}
+}
+@media (prefers-reduced-motion:reduce){#hint{transition:none}}
+</style>
+<link rel="alternate" hreflang="ko" href="layers3d.html"><link rel="alternate" hreflang="en" href="layers3d.en.html"><link rel="alternate" hreflang="zh-CN" href="layers3d.zh.html"><link rel="alternate" hreflang="ja" href="layers3d.ja.html"><link rel="alternate" hreflang="uz" href="layers3d.uz.html"><link rel="alternate" hreflang="ru" href="layers3d.ru.html"><link rel="alternate" hreflang="vi" href="layers3d.vi.html"><link rel="alternate" hreflang="x-default" href="layers3d.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans","IBM Plex Sans KR",system-ui,sans-serif}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
+<body>
+<canvas id="cv" aria-label="3D picture of the layered ontology. Use the legend below to turn layers and line types on and off, and select a concept by search or by clicking a point."></canvas>
+<div id="loading">Loading 8,347 concepts…</div>
+<header>
+ <div class="brand">Layered ontology 3D<small>ahnboat lab · layer = academic-classification mid-level</small></div>
+ <div class="search"><input id="q" type="search" placeholder="Find a concept (e.g. gradient descent)" autocomplete="off" aria-label="Find a concept"><div class="sug" id="sug" role="listbox"></div></div>
+ <button class="bt" id="spin" aria-pressed="true">Slow rotate</button>
+ <button class="bt" id="reset">Reset view</button>
+</header>
+<div id="legend">
+ <h4>Layers (click to toggle · double-click to show only that layer)</h4>
+ <div class="row" id="floorRow"></div>
+ <div class="row more"><div style="width:100%"><h4>Line type</h4></div><span id="edgeRow" style="display:contents"></span></div>
+ <div class="row more"><div style="width:100%"><h4>Filter by perspective</h4></div><select id="persp" aria-label="Filter by perspective"><option value="-1">All perspectives</option></select></div>
+</div>
+<div id="panel" role="dialog" aria-label="Selected concept"><button class="x" id="px" aria-label="Close">×</button><div id="pbody"></div></div>
+<div id="stat"></div>
+<div id="hint">Drag to rotate; wheel or two-finger pinch to zoom · click a point to leave only its neighbors</div>
+<script>if(innerWidth<=760)document.getElementById("hint").textContent="Drag to rotate · click a point for neighbors only";</script>
+<script src="assets/layers3d-data.js"></script>
+<script>
+(function(){
+'use strict';
+var D=window.L3D; if(!D){document.getElementById('loading').textContent='Could not read the data. Run tools/build_layers3d.py first.';return;}
+document.getElementById('loading').remove();
+var EMBED=/[?&]embed=1/.test(location.search); if(EMBED) document.body.classList.add('embed');
+var $=function(i){return document.getElementById(i);};
+var cv=$('cv'), ctx=cv.getContext('2d');
+var F=D.floors, N=D.nodes, NF=F.length, GAP=120, W=1000;
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// ---------- 복사본(층마다 하나씩 놓인 점)
+var cpNode=[], cpFloor=[], wx=[], wy=[], wz=[], copiesOf=[];
+N.forEach(function(n,i){ copiesOf[i]=[]; n[6].forEach(function(p){ var k=cpNode.length; cpNode.push(i); cpFloor.push(p[0]);
+  wx.push((p[1]-.5)*W); wz.push((p[2]-.5)*W); wy.push((p[0]-(NF-1)/2)*GAP); copiesOf[i].push(k); }); });
+var NC=cpNode.length, sx=new Float32Array(NC), sy=new Float32Array(NC), sd=new Float32Array(NC);
+function copyOn(i,f){var c=copiesOf[i]; for(var j=0;j<c.length;j++) if(cpFloor[c[j]]===f) return c[j]; return -1;}
+
+// ---------- 선 세 종류
+var LA=[],LB=[],LK=[],LF=[],LR=[]; // copyA, copyB, kind(0 관계,1 통로,2 후보), floor(색), rel 이름
+var adj=N.map(function(){return [];});
+D.rel.forEach(function(e){ e[3].forEach(function(f){ LA.push(copyOn(e[0],f)); LB.push(copyOn(e[1],f)); LK.push(0); LF.push(f); LR.push(e[2]); });
+  adj[e[0]].push([e[1],0,e[2]]); adj[e[1]].push([e[0],0,e[2]]); });
+copiesOf.forEach(function(c){ for(var j=1;j<c.length;j++){ LA.push(c[j-1]); LB.push(c[j]); LK.push(1); LF.push(-1); LR.push(-1);} });
+D.cand.forEach(function(e){ var best=null; copiesOf[e[0]].forEach(function(a){copiesOf[e[1]].forEach(function(b){ var d=Math.abs(cpFloor[a]-cpFloor[b]); if(d>0&&(!best||d<best[2])) best=[a,b,d]; });});
+  if(best){ LA.push(best[0]); LB.push(best[1]); LK.push(2); LF.push(-1); LR.push(e[2]); }
+  adj[e[0]].push([e[1],2,e[2]]); adj[e[1]].push([e[0],2,e[2]]); });
+var NL=LA.length;
+
+// ---------- 상태
+var Z0=innerWidth<=760?1.0:.74;
+var S={yaw:-.55,pitch:.42,dist:1850,zoom:Z0,spin:!RM,floorOn:F.map(function(){return true;}),solo:-1,
+  kindOn:[true,true,false],persp:-1,sel:-1,focus:null};
+var KIND=[['Intra-layer relation','#7b8496',D.stats.relations],['Passage (shared concept)','#d23b6c',D.stats.passages],['Candidate passage','#e0a000',D.cand.length]];
+
+// ---------- 범례
+F.forEach(function(f,i){ var b=document.createElement('button'); b.className='chip'; b.setAttribute('aria-pressed','true');
+  b.innerHTML='<i style="background:'+f.color+'"></i>'+f.name+' <small style="color:#8a92a3">'+f.n.toLocaleString()+'</small>';
+  var t=0; b.onclick=function(){ var now=Date.now(); if(now-t<350){ S.solo=S.solo===i?-1:i; S.floorOn=F.map(function(_,k){return S.solo<0||k===S.solo;}); } else { S.solo=-1; S.floorOn[i]=!S.floorOn[i]; }
+    t=now; syncChips(); draw(); }; $('floorRow').appendChild(b); });
+function syncChips(){ [].forEach.call($('floorRow').children,function(b,i){ b.setAttribute('aria-pressed',S.floorOn[i]); b.classList.toggle('solo',S.solo===i); }); }
+KIND.forEach(function(k,i){ var b=document.createElement('button'); b.className='chip'; b.setAttribute('aria-pressed',S.kindOn[i]);
+  b.innerHTML='<i style="background:'+k[1]+'"></i>'+k[0]+' <small style="color:#8a92a3">'+k[2].toLocaleString()+'</small>';
+  b.onclick=function(){ S.kindOn[i]=!S.kindOn[i]; b.setAttribute('aria-pressed',S.kindOn[i]); draw(); }; $('edgeRow').appendChild(b); });
+D.persp.forEach(function(p,i){ var o=document.createElement('option'); o.value=i; o.textContent=p.ko+' ('+p.n.toLocaleString()+')'; $('persp').appendChild(o); });
+$('persp').onchange=function(){ S.persp=+this.value; draw(); };
+if(innerWidth<=760||EMBED) $('legend').classList.add('fold');
+$('legend').addEventListener('click',function(e){ if(e.target.tagName==='H4') this.classList.toggle('fold'); });
+$('stat').textContent='Concepts '+D.stats.concepts.toLocaleString()+' · layers '+NF+' · shared concepts '+D.stats.junction.toLocaleString()+' · linked layer pairs '+D.stats.pairsLinked+'/'+D.stats.pairsTotal+' · data '+D.updated;
+
+// ---------- 투영
+var CW=0,CH=0,DPR=1;
+function resize(){ DPR=Math.min(2,devicePixelRatio||1); CW=innerWidth; CH=innerHeight; cv.width=CW*DPR; cv.height=CH*DPR; ctx.setTransform(DPR,0,0,DPR,0,0); draw(); }
+function proj(x,y,z,o){ var cy=Math.cos(S.yaw), syw=Math.sin(S.yaw), cp=Math.cos(S.pitch), spi=Math.sin(S.pitch);
+  var x1=x*cy-z*syw, z1=x*syw+z*cy; var y2=y*cp-z1*spi, z2=y*spi+z1*cp; var d=S.dist+z2; var f=Math.min(CW,CH*1.6)*.95*S.zoom/d*1.25;
+  o[0]=CW/2+x1*f; o[1]=CH*(EMBED?.5:.47)-y2*f; o[2]=d; return o; }
+var tmp=[0,0,0];
+function projectAll(){ for(var k=0;k<NC;k++){ proj(wx[k],wy[k],wz[k],tmp); sx[k]=tmp[0]; sy[k]=tmp[1]; sd[k]=tmp[2]; } }
+function fog(d){ var a=1-(d-(S.dist-650))/1500; return a<.18?.18:a>1?1:a; }
+function rgba(hex,a){ var n=parseInt(hex.slice(1),16); return 'rgba('+(n>>16)+','+(n>>8&255)+','+(n&255)+','+a.toFixed(3)+')'; }
+
+// ---------- 그리기
+function visibleCopy(k){ return S.floorOn[cpFloor[k]]; }
+function perspOk(i){ return S.persp<0 || (N[i][2]>>S.persp&1); }
+var raf=0; function draw(){ if(!raf) raf=requestAnimationFrame(render); }
+function render(){ raf=0; ctx.clearRect(0,0,CW,CH); projectAll();
+  var focus=S.focus, P=[0,0,0];
+  // 층 판
+  var order=F.map(function(_,i){return i;});
+  order.forEach(function(fi){ if(!S.floorOn[fi]) return; var y=(fi-(NF-1)/2)*GAP, c=[[-520,-330],[520,-330],[520,330],[-520,330]];
+    ctx.beginPath(); c.forEach(function(q,j){ proj(q[0],y,q[1],P); j?ctx.lineTo(P[0],P[1]):ctx.moveTo(P[0],P[1]); }); ctx.closePath();
+    var dim=focus?.5:1; ctx.fillStyle=rgba(F[fi].color,.045*dim); ctx.fill(); ctx.strokeStyle=rgba(F[fi].color,.35*dim); ctx.lineWidth=1; ctx.stroke();
+    proj(-520,y,330,P); ctx.font='700 12px '+getComputedStyle(document.body).fontFamily; ctx.fillStyle=rgba(F[fi].color,focus?.55:.95);
+    ctx.fillText(F[fi].name+' '+F[fi].code,P[0]-4-ctx.measureText(F[fi].name+' '+F[fi].code).width,P[1]+4); });
+  // 선: 묶어서 한 번에
+  var buckets={};
+  function push(key,k){ (buckets[key]||(buckets[key]=[])).push(k); }
+  for(var l=0;l<NL;l++){ var a=LA[l], b=LB[l]; if(a<0||b<0) continue; var kd=LK[l]; if(!S.kindOn[kd]&&!(focus&&(cpNode[a]===S.sel||cpNode[b]===S.sel))) continue;
+    if(!visibleCopy(a)||!visibleCopy(b)) continue;
+    var hot=focus && (cpNode[a]===S.sel||cpNode[b]===S.sel) && (kd===1? true : focus[cpNode[a]]&&focus[cpNode[b]]);
+    if(focus && !hot){ push('d'+kd,l); continue; }
+    if(!focus && S.persp>=0 && !(perspOk(cpNode[a])&&perspOk(cpNode[b]))){ push('d'+kd,l); continue; }
+    var lv=Math.min(2,Math.floor((1-fog((sd[a]+sd[b])/2))*4));
+    push((hot?'h':'n')+kd+'_'+(kd===0?LF[l]:'x')+'_'+lv,l); }
+  Object.keys(buckets).forEach(function(key){ var ls=buckets[key], kd=+key[1], col, alpha, w=1;
+    if(key[0]==='d'){ col=kd===0?'#7b8496':KIND[kd][1]; alpha=focus?.035:.05; }
+    else { var parts=key.split('_'), lv=+parts[2]; col=kd===0?F[+parts[1]].color:KIND[kd][1];
+      alpha=(key[0]==='h'?.95:(kd===0?.16:kd===1?.17:.45))*(1-lv*.28); w=key[0]==='h'?1.8:(kd===0?.7:1); }
+    ctx.strokeStyle=rgba(col,alpha); ctx.lineWidth=w; ctx.beginPath();
+    if(kd===2&&key[0]!=='d') ctx.setLineDash([4,3]); else ctx.setLineDash([]);
+    for(var j=0;j<ls.length;j++){ var l=ls[j]; ctx.moveTo(sx[LA[l]],sy[LA[l]]); ctx.lineTo(sx[LB[l]],sy[LB[l]]); } ctx.stroke(); });
+  ctx.setLineDash([]);
+  // 점: 층 색으로 묶어서
+  var sz=Math.max(1.6,Math.min(4,2.2*S.zoom));
+  for(var fi=0;fi<NF;fi++){ if(!S.floorOn[fi]) continue; var col=F[fi].color;
+    for(var lv=0;lv<3;lv++){ ctx.fillStyle=rgba(col,(focus?.10:1)*(1-lv*.3));
+      for(var k=0;k<NC;k++){ if(cpFloor[k]!==fi) continue; var i=cpNode[k]; if(focus&&focus[i]) continue; if(!focus&&!perspOk(i)) continue;
+        var L=Math.min(2,Math.floor((1-fog(sd[k]))*4)); if(L!==lv) continue; ctx.fillRect(sx[k]-sz/2,sy[k]-sz/2,sz,sz); } }
+    if(!focus&&S.persp>=0){ ctx.fillStyle=rgba(col,.06); for(var k2=0;k2<NC;k2++){ if(cpFloor[k2]===fi&&!perspOk(cpNode[k2])) ctx.fillRect(sx[k2]-1,sy[k2]-1,2,2);} } }
+  if(focus){ var labels=[];
+    Object.keys(focus).forEach(function(id){ id=+id; copiesOf[id].forEach(function(k){ if(!visibleCopy(k)) return; var big=id===S.sel;
+      ctx.fillStyle=F[cpFloor[k]].color; var s=big?9:5; ctx.fillRect(sx[k]-s/2,sy[k]-s/2,s,s);
+      if(big){ ctx.strokeStyle='#1d2433'; ctx.lineWidth=2; ctx.strokeRect(sx[k]-8,sy[k]-8,16,16); }
+      labels.push([k,id,big]); }); });
+    labels.sort(function(a,b){return b[2]-a[2];}).slice(0,46).forEach(function(L){ var k=L[0]; ctx.font=(L[2]?'800 14px ':'500 11.5px ')+getComputedStyle(document.body).fontFamily;
+      var t=N[L[1]][0]; if(t.length>18) t=t.slice(0,17)+'…'; ctx.lineWidth=3; ctx.strokeStyle='rgba(255,255,255,.9)'; ctx.strokeText(t,sx[k]+7,sy[k]-6); ctx.fillStyle=L[2]?'#1d2433':'#3c4558'; ctx.fillText(t,sx[k]+7,sy[k]-6); }); }
+}
+
+// ---------- 고르기(초점)
+function select(i,fly){ S.sel=i; if(i<0){ S.focus=null; $('panel').style.display='none'; if(location.hash) history.replaceState(null,'',location.pathname+location.search); draw(); return; }
+  var f={}; f[i]=1; adj[i].forEach(function(a){ f[a[0]]=1; }); S.focus=f; S.spin=false; $('spin').setAttribute('aria-pressed','false');
+  var h=LCOUNT[N[i][0]]===1?'#/c/'+encodeURIComponent(N[i][0]):'#/n/'+i; if(decodeURIComponent(location.hash)!==decodeURIComponent(h)) history.replaceState(null,'',h); panel(i); hideHint(); draw(); }
+function panel(i){ var n=N[i], esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  var fl=n[6].map(function(p){return '<span class="tag" style="background:'+F[p[0]].color+'">'+F[p[0]].name+'</span>';}).join('');
+  var ps=D.persp.filter(function(_,k){return n[2]>>k&1;}).map(function(p){return '<span class="tag p">'+p.ko+'</span>';}).join('')||'<small style="color:#8a92a3">No perspective tag</small>';
+  var url=D.bases[n[3]]+'/'+n[4];
+  var rel=adj[i].filter(function(a){return a[1]===0;}), cd=adj[i].filter(function(a){return a[1]===2;});
+  function li(a){ var r=a[1]===0?D.rels[a[2]]:(a[2]===0?'Similar definition':'Same name'); return '<li><button data-n="'+a[0]+'">'+esc(N[a[0]][0])+'</button> <small>'+esc(r)+' · '+N[a[0]][6].map(function(p){return F[p[0]].name;}).join('·')+'</small></li>'; }
+  $('pbody').innerHTML='<h2>'+esc(n[0])+'</h2><div class="kind">'+esc(D.kinds[n[5]]||'')+(n[6].length>1?' · <b style="color:#d23b6c">Shared concept — spans layers '+n[6].length+'</b>':'')+'</div>'+
+    '<div class="tags">'+fl+'</div><div class="tags">'+ps+'</div><p>'+esc(n[1])+'</p><a class="go" href="'+esc(url)+'" target="_blank" rel="noopener">View the explanation where this concept appears ↗</a>'+
+    (rel.length?'<h3>Intra-layer links '+rel.length+'</h3><ul>'+rel.slice(0,40).map(li).join('')+'</ul>':'')+
+    (cd.length?'<h3>Candidate passages '+cd.length+' (not confirmed)</h3><ul>'+cd.slice(0,20).map(li).join('')+'</ul>':'');
+  $('panel').style.display='block'; }
+$('pbody').addEventListener('click',function(e){ var b=e.target.closest('button[data-n]'); if(b) select(+b.dataset.n,true); });
+$('px').onclick=function(){ select(-1); };
+function flyTo(i){ hideHint(); draw(); }
+
+// ---------- 찾기
+var LBL=N.map(function(n){return n[0].toLowerCase();}), LCOUNT={}; N.forEach(function(n){LCOUNT[n[0]]=(LCOUNT[n[0]]||0)+1;});
+$('q').addEventListener('input',function(){ var v=this.value.trim().toLowerCase(), box=$('sug'); if(!v){box.style.display='none';return;}
+  var hits=[]; for(var i=0;i<N.length&&hits.length<40;i++) if(LBL[i].indexOf(v)>=0) hits.push(i);
+  hits.sort(function(a,b){ return (LBL[a]===v?-1:0)-(LBL[b]===v?-1:0) || (LBL[a].indexOf(v)-LBL[b].indexOf(v)) || (N[b][6].length-N[a][6].length); });
+  box.innerHTML=hits.slice(0,10).map(function(i){return '<button data-n="'+i+'">'+N[i][0].replace(/</g,'&lt;')+' <small>'+N[i][6].map(function(p){return F[p[0]].name;}).join('·')+'</small></button>';}).join('')||'<div style="padding:8px 10px;color:#8a92a3">No matching concept</div>';
+  box.style.display='block'; });
+$('q').addEventListener('keydown',function(e){ if(e.key==='Enter'){ var b=$('sug').querySelector('button'); if(b){ select(+b.dataset.n,true); $('sug').style.display='none'; this.blur(); } } });
+$('sug').addEventListener('click',function(e){ var b=e.target.closest('button'); if(b){ select(+b.dataset.n,true); this.style.display='none'; } });
+
+// ---------- 조작
+var ptr={}, down=null, moved=false;
+function hideHint(){ var h=$('hint'); if(h) h.style.opacity=0; }
+cv.addEventListener('pointerdown',function(e){ cv.setPointerCapture(e.pointerId); ptr[e.pointerId]=[e.clientX,e.clientY]; down=[e.clientX,e.clientY,S.yaw,S.pitch]; moved=false; cv.classList.add('drag'); S.spin=false; $('spin').setAttribute('aria-pressed','false'); hideHint(); });
+cv.addEventListener('pointermove',function(e){ if(!ptr[e.pointerId]) return; var ids=Object.keys(ptr);
+  if(ids.length===2){ var o=ptr[ids[0]], p=ptr[ids[1]], d0=Math.hypot(o[0]-p[0],o[1]-p[1]); ptr[e.pointerId]=[e.clientX,e.clientY]; o=ptr[ids[0]]; p=ptr[ids[1]];
+    var d1=Math.hypot(o[0]-p[0],o[1]-p[1]); if(d0>0){ S.zoom=Math.max(.5,Math.min(6,S.zoom*d1/d0)); moved=true; draw(); } return; }
+  ptr[e.pointerId]=[e.clientX,e.clientY]; var dx=e.clientX-down[0], dy=e.clientY-down[1]; if(Math.abs(dx)+Math.abs(dy)>4) moved=true;
+  S.yaw=down[2]+dx*.006; S.pitch=Math.max(-.15,Math.min(1.45,down[3]+dy*.005)); draw(); });
+function up(e){ delete ptr[e.pointerId]; cv.classList.remove('drag'); if(!moved&&Object.keys(ptr).length===0) pick(e.clientX,e.clientY); }
+cv.addEventListener('pointerup',up); cv.addEventListener('pointercancel',function(e){delete ptr[e.pointerId];});
+cv.addEventListener('wheel',function(e){ e.preventDefault(); S.zoom=Math.max(.5,Math.min(6,S.zoom*Math.exp(-e.deltaY*.0012))); hideHint(); draw(); },{passive:false});
+function pick(x,y){ var best=-1, bd=11*11; for(var k=0;k<NC;k++){ if(!visibleCopy(k)) continue; if(!S.focus&&!perspOk(cpNode[k])) continue; var dx=sx[k]-x, dy=sy[k]-y, d=dx*dx+dy*dy; if(d<bd){bd=d;best=k;} }
+  if(best>=0) select(cpNode[best],false); else if(S.focus) select(-1); }
+$('spin').onclick=function(){ S.spin=!S.spin; this.setAttribute('aria-pressed',S.spin); if(S.spin) loop(); };
+$('reset').onclick=function(){ S.yaw=-.55; S.pitch=.42; S.zoom=Z0; S.solo=-1; S.floorOn=F.map(function(){return true;}); S.persp=-1; $('persp').value='-1'; syncChips(); select(-1); };
+addEventListener('keydown',function(e){ if(e.key==='Escape') select(-1); });
+var last=0; function loop(t){ if(!S.spin) return; if(t&&last) S.yaw+=(t-last)*.00008; last=t||0; render(); requestAnimationFrame(loop); }
+function route(){ var h=decodeURIComponent(location.hash), m=h.match(/^#\/n\/(\d+)/); if(m&&N[+m[1]]) return select(+m[1],true);
+  m=h.match(/^#\/c\/(.+)$/); if(m){ var best=-1; N.forEach(function(n,i){ if(n[0]===m[1]&&(best<0||n[6].length>N[best][6].length)) best=i; }); if(best>=0) select(best,true); } }
+addEventListener('hashchange',route); addEventListener('resize',resize);
+resize(); route(); if(S.spin) requestAnimationFrame(loop); setTimeout(hideHint,6000);
+window.L3DV={select:select,state:S,draw:draw};
+})();
+</script>
+</body>
+</html>
